@@ -36,6 +36,8 @@ Los gastos se ordenan automáticamente:
 - **Sugerencia automática de categoría** según la descripción del gasto  
 - **Resumen inteligente** que agrupa los gastos por categoría y los ordena de mayor a menor gasto  
 
+###📥 Descargar gastos en CSV
+
 Ejemplo:
 
 • hogar: 320.50€
