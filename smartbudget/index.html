@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartBudget - Gestor de Gastos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartBudget</h1>
+        <p>Tu gestor de gastos con IA</p>
+    </header>
+
+    <main>
+
+        <!-- FORMULARIO PARA AÑADIR GASTOS -->
+        <section id="form-section">
+            <h2>Añadir gasto</h2>
+
+            <form id="gasto-form">
+                <input type="number" id="cantidad" placeholder="Cantidad (€)" step="0.01" required>
+
+                <input type="text" id="descripcion" placeholder="Descripción" required>
+
+                <input type="date" id="fecha" required>
+
+                <select id="categoria" required>
+                    <option value="">Selecciona categoría</option>
+                    <option value="comida">Comida</option>
+                    <option value="transporte">Transporte</option>
+                    <option value="ocio">Ocio</option>
+                    <option value="hogar">Hogar</option>
+                    <option value="niños">Niños</option>
+                    <option value="colegios">Colegios</option>
+                    <option value="educacion">Educación</option>
+                    <option value="ahorros">Ahorros</option>
+                    <option value="emergencias">Emergencias</option>
+                    <option value="otros">Otros</option>
+                </select>
+
+                <button type="submit">Guardar gasto</button>
+            </form>
+
+            <!-- IA: sugerencia automática -->
+            <p id="sugerencia-ia" class="ia-box"></p>
+        </section>
+
+        <!-- LISTA DE GASTOS -->
+        <section id="lista-section">
+            <h2>Gastos del mes</h2>
+            <ul id="lista-gastos"></ul>
+        </section>
+
+        <!-- ESTADÍSTICAS -->
+        <section id="stats-section">
+            <h2>Estadísticas</h2>
+            <p>Total del mes: <span id="total-mes">0</span> €</p>
+
+            <canvas id="grafica"></canvas>
+        </section>
+
+        <!-- IA: RESUMEN INTELIGENTE -->
+        <section id="ia-section">
+            <h2>Resumen generado por IA</h2>
+            <button id="btn-resumen-ia">Generar resumen</button>
+            <p id="texto-resumen-ia" class="ia-box"></p>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-3d"></script>
+
+</body>
+</html>
